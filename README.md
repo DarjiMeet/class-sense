@@ -4,8 +4,6 @@
 
 ClassSense watches a live webcam feed and raises an alert when someone raises a hand or keeps their head down. It names enrolled people, keeps their identity through occlusion and track swaps, and turns alerts into per-person activity insights. Everything runs locally: camera frames and face data never leave the machine.
 
-> Formerly **Poselytics**.
-
 
 ---
 
