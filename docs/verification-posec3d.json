@@ -1,0 +1,77 @@
+{
+  "created_at": "2026-10-19T09:06:39.968142+00:00",
+  "model": "PoseC3D SlowOnly R50, NTU60 cross-subject, COCO17 keypoints",
+  "device": "cuda:0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.10.11",
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "mmaction2": "1.1.0",
+    "mmcv-lite": "2.0.1",
+    "mmengine": "0.10.7",
+    "ultralytics": "8.4.182"
+  },
+  "pose_weights": "yolo26s-pose.pt",
+  "config_sha256": "c72354f3ce83934fb0a22287f82a078e3d9519206748e0ea8b5b01bb6431e79a",
+  "original_config_sha256": "0188344bfdc04a2d7aee8c0e71742a6398778647866fe64cdb4f4ac2cc2483cb",
+  "checkpoint_sha256": "38db104be0139bc2d57d662031de2e59eaa5302b6d33548628de1bf4af2a0f9d",
+  "labels_sha256": "4b6fc7042fd3a58e15eb70b8d021e2b6c9b2ca2ca996df2b7e98434189b7f0b5",
+  "checkpoint_loading": "torch.load(weights_only=True), strict state_dict match",
+  "official_sample_expected": "hugging other person",
+  "official_sample_top3": [
+    {
+      "label": "hugging other person",
+      "score": 0.9984
+    },
+    {
+      "label": "pat on back of other person",
+      "score": 0.0002
+    },
+    {
+      "label": "touch other person's pocket",
+      "score": 0.0002
+    }
+  ],
+  "official_sample_passed": true,
+  "per_person": [
+    {
+      "track_id": 1,
+      "top3": [
+        {
+          "label": "cross hands in front (say stop)",
+          "score": 0.375
+        },
+        {
+          "label": "hugging other person",
+          "score": 0.3616
+        },
+        {
+          "label": "pointing to something with finger",
+          "score": 0.0968
+        }
+      ],
+      "ms": 50.8
+    },
+    {
+      "track_id": 2,
+      "top3": [
+        {
+          "label": "throw",
+          "score": 0.1529
+        },
+        {
+          "label": "touch back (backache)",
+          "score": 0.124
+        },
+        {
+          "label": "drop",
+          "score": 0.108
+        }
+      ],
+      "ms": 54.3
+    }
+  ],
+  "mixed_track_rejected": true,
+  "per_person_passed": true,
+  "note": "Software verification only; not a measure of classroom action accuracy."
+}

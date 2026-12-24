@@ -1,0 +1,5 @@
+hand_raised_enabled: true
+unknown_alerts: true
+confirm_seconds: 1.0
+release_seconds: 0.6
+cooldown_seconds: 3.0

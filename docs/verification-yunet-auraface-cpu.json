@@ -1,0 +1,44 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "models": {
+    "face_smoke": {
+      "passed": true,
+      "faces_detected": 0,
+      "input": "blank synthetic image",
+      "aligned_face_embeddings": 0,
+      "synthetic_embedding_dimensions": 512,
+      "synthetic_embedding_norm": 1.0,
+      "processing_ms": 139.89861300001394,
+      "model_id": "yunet-auraface:5b504d1a8a790f69a9647d5e601a4a0935a09eeb77869fe644e5d9d660d7480e",
+      "runtime": {
+        "detector": "YuNet",
+        "detector_device": "cpu",
+        "recognizer": "AuraFace",
+        "recognizer_device": "cpu",
+        "recognizer_provider": "CPUExecutionProvider",
+        "fallback_reason": null
+      },
+      "weights": {
+        "yunet_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+        "auraface_sha256": "a7933ea5330113b01c9b60351d8f4c33003f145d8470ac5f0e52ee2effe25c60"
+      },
+      "note": "Exercises YuNet and AuraFace; not an identity accuracy evaluation"
+    }
+  },
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "ultralytics": "8.3.111",
+  "opencv-python": "4.11.0.86",
+  "onnxruntime": "1.21.1",
+  "onnxruntime-gpu": "not installed",
+  "mmaction2": "not installed",
+  "mmcv": "not installed",
+  "mmengine": "not installed",
+  "device": "cpu",
+  "hardware": {
+    "cuda_available": false,
+    "torch": "2.6.0+cpu",
+    "torch_cuda": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "models": {
+    "pose_smoke": {
+      "passed": true,
+      "people_detected": 4,
+      "processing_ms": 287.6829090018873,
+      "input": "provided local image",
+      "note": "A blank image tests loading/tracking execution only, not detection accuracy"
+    }
+  },
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "ultralytics": "8.3.111",
+  "insightface": "0.7.3",
+  "onnxruntime": "1.21.1",
+  "onnxruntime-gpu": "not installed",
+  "mmaction2": "not installed",
+  "mmcv": "not installed",
+  "mmengine": "not installed",
+  "device": "cpu",
+  "hardware": {
+    "cuda_available": false,
+    "torch": "2.6.0+cpu",
+    "torch_cuda": null
+  }
+}

@@ -1,0 +1,53 @@
+# Install from the project root: python -m pip install -r backend/requirements.txt
+# NVIDIA setup: PyTorch CUDA 12.4 + ONNX Runtime GPU. Requires a compatible GPU/driver.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+
+# Backend
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic-settings==2.9.1
+sqlalchemy==2.0.40
+python-multipart==0.0.20
+pillow==11.2.1
+numpy==1.26.4
+cryptography==44.0.2
+pyyaml==6.0.2
+alembic==1.15.2
+# Insights chatbot (CHAT_ENABLED), answered by a Groq model.
+groq==1.6.0
+
+# Pose tracking, YuNet detection and AuraFace recognition
+ultralytics==8.4.182
+lap==0.5.12
+opencv-python==4.11.0.86
+onnxruntime-gpu==1.21.1
+
+# Experimental PoseC3D action classification (scripts/setup_posec3d.py)
+# MMAction2 1.2.0 failed module registration; 1.1.0 needs MMCV-lite 2.0.1 (no compiled ops).
+# opencv-contrib-python must stay at the same version as opencv-python: both install cv2.
+mmaction2==1.1.0
+mmcv-lite==2.0.1
+mmengine==0.10.7
+opencv-contrib-python==4.11.0.86
+decord==0.6.0
+einops==0.8.2
+
+# Palm check for hand raises (PALM_CHECK_ENABLED). 1.1.1 reuses the pinned numpy and
+# OpenCV builds above; older 0.10.x releases pull in jax instead.
+mediapipe==1.1.1
+
+# TensorRT engines for the YOLO models (TENSORRT_ENABLED, scripts/build_tensorrt.py).
+# onnx 1.18 keeps numpy 1.26; newer onnx releases pull in numpy 2.
+tensorrt-cu12==10.13.3.9
+onnx==1.18.0
+onnxslim==0.1.98
+
+# Session recordings (ffmpeg, with NVENC support on NVIDIA drivers from 520).
+imageio-ffmpeg==0.6.0
+
+# Project checks
+pytest==8.3.5
+httpx==0.28.1
+ruff==0.11.7

@@ -1,0 +1,22 @@
+{
+  "device": "cpu",
+  "hardware": {
+    "cuda_available": false,
+    "torch": "2.6.0+cpu",
+    "torch_cuda": null
+  },
+  "iterations": 10,
+  "input_shape": [
+    1080,
+    810,
+    3
+  ],
+  "people_detected_range": [
+    4,
+    4
+  ],
+  "p50_ms": 91.79845549988386,
+  "p95_ms": 122.90173430046704,
+  "throughput_fps": 10.512554888336343,
+  "scope": "static-image pose+tracking; excludes face, PoseC3D, network and notifications"
+}
